@@ -59,3 +59,6 @@ src/util/         money, dates, logging
 tests/            pytest suite (69 tests)
 
 See DESIGN.md for architecture and DECISION_LOG.md for locked assumptions.
+## Project Demo Video
+
+[Watch Project Demo Video](https://drive.google.com/file/d/1Tzfa2GIPsp2Ac-3cX1aPqVnTnfCdjcOM/view?usp=sharing)
